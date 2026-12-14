@@ -7,7 +7,7 @@
 
 macOS application firewall, encrypted DNS proxy, and WireGuard VPN built for AI agents.
 
-Snatch filters outgoing connections per app and script inside a local Swift Network Extension, with a localhost-only MCP and SSE API. Any MCP client can inspect traffic, edit rules, or toggle DNS and VPN on demand. With [Pine](https://pine.pmnd.re), your agent wakes on live SSE events to block malware, telemetry, and sketchy connections on its own.
+Snatch filters outgoing connections per app and script inside a local Swift Network Extension, with a localhost-only MCP and SSE API. Any MCP client can inspect traffic, edit rules, or toggle DNS and VPN on demand. With [Pine](https://pine.pmnd.re), your agent wakes on live SSE events to automatically block malware, telemetry, and sketchy connections.
 
 <p align="center">
   <img src="docs/images/panel.png" alt="The Snatch menu bar panel" width="380">
